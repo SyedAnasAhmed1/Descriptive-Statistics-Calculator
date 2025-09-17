@@ -20,10 +20,10 @@ This project is available in both **Jupyter Notebook** and **Python script** for
 
 ## 📂 Project Structure
 
-descriptive-stats-calculator/
-│── README.md                # Project documentation
-│── stats\_calculator.ipynb   # Jupyter Notebook implementation
-│── stats\_calculator.py      # Python script version
+descriptive-stats-calculator/                                                                                                                                                                                                                                     
+│── README.md                                                         # Project documentation                                                                                                                                                                                   
+│── stats\_calculator.ipynb                                          # Jupyter Notebook implementation                                                                                                                                                                               
+│── stats\_calculator.py                                             # Python script version                                                   
 
 ---
 
